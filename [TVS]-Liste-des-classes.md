@@ -248,6 +248,7 @@ __Accesseurs et mutateurs__
 
 
 ### TODO
+- [ ] renommer la classe en VoterAnswer
 - [ ] renommer _'userAnswer'_ en _'answer'_
 - [ ] une fonction du style isCorrect() permettant de vérifier si la réponse du votant est correcte
 

@@ -259,3 +259,4 @@ TABLE UserAnswer :
     Int ID_Session
     TEXT Content
 ```
+(une discussion a déjà été menée avec Sacha)

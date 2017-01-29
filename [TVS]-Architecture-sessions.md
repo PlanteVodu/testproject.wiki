@@ -1,6 +1,6 @@
-# Architecture Session & classes dérivées
+# Architecture des classes concernant la session
 
-## Session
+## SessionBase
 
 Les informations génériques d'une session (cad: communes à tous les types de session) sont:
 
@@ -12,7 +12,7 @@ Les informations génériques d'une session (cad: communes à tous les types de 
 - ...
 ```
 
-#### Session_Voter
+#### SessionVoter
 
 ```
 - la liste des réponses aux différentes questions de la série
@@ -21,7 +21,7 @@ Elles sont normalement affichées à la fin.
 - ...
 ```
 
-#### Session_Creator
+#### SessionCreator
 
 ```
 - votants connectés à la session
@@ -29,7 +29,7 @@ Elles sont normalement affichées à la fin.
 - ...
 ```
 
-#### Session_Server
+#### SessionServer
 
 ```
 - mot de passe (crypté)

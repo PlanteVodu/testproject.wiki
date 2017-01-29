@@ -18,7 +18,7 @@ publique           | [Voter](#voter)                   | un votant
 
 # Answer
 
-[Code](https://github.com/CeriAvignon/FlashQuiz/blob/TVS/src/Answer.java)
+[Code](https://github.com/CeriAvignon/FlashQuiz/blob/TVS/src/votingsession/Answer.java)
 
 Une réponse est définie par le créateur de la série de questions. Elle correspond soit à une/la réponse correcte à une question, soit aux réponses proposées dans le cas d'une question à choix multiples.
 
@@ -58,7 +58,7 @@ publique   | void     | setState   | boolean state  | Mutateur
 
 # Question
 
-[Code](https://github.com/CeriAvignon/FlashQuiz/blob/TVS/src/Question.java)
+[Code](https://github.com/CeriAvignon/FlashQuiz/blob/TVS/src/votingsession/Question.java)
 
 Une question, avec un type (parmi "Free", "Radio", "Checkbox", "Number", "OrdoredList"), un énoncé, une liste de [réponses](#answer) possibles et/ou correctes, ainsi qu'un temps maximal alloué.
 
@@ -101,7 +101,7 @@ publique   | void             | setAllocatedTime | int time         | Mutateur
 
 # List
 
-[Code](https://github.com/CeriAvignon/FlashQuiz/blob/TVS/src/List.java)
+[Code](https://github.com/CeriAvignon/FlashQuiz/blob/TVS/src/votingsession/List.java)
 
 La série de questions.
 
@@ -145,9 +145,9 @@ publique   | void             | setIsQuestionOrderRandom | boolean isRandom | Mu
 
 # Session
 
-[Proposition d'architecture pour les classes Session](https://github.com/CeriAvignon/FlashQuiz/blob/TVS/Proposition_architecture_sessions.md)
+[Proposition d'architecture pour les classes Session](https://github.com/CeriAvignon/FlashQuiz/wiki/[TVS]-Architecture-sessions)
 
-[Proposition de déroulement pour chaque type de session](https://github.com/CeriAvignon/FlashQuiz/blob/TVS/Proposition_deroulement.md)
+[Proposition de déroulement pour chaque type de session](https://github.com/CeriAvignon/FlashQuiz/wiki/[TVS]-Déroulement-d'une-session-de-vote)
 
 La classe Session a pour but d'initialiser et gérer la session de vote (passer d'une étape à l'autre, etc.).
 
@@ -156,12 +156,12 @@ Nous avons dégagé trois aspects, trois points de vue, lors de la session de vo
 - le créateur de la session
 - le serveur
 
-Pour modéliser cettre structure, la session est donc découpée en une classe mère abstraite [Session](#session-base), ainsi que trois classes filles [SessionVoter](#sessionvoter), [SessionCreator](#sessioncreator) et [SessionServer](#sessionserver) qui seront utilisées respectivement sur les appareils des votants, du créateur et sur le serveur.
+Pour modéliser cettre structure, la session est donc découpée en une classe mère abstraite [Session](#session-base), ainsi que trois classes dérivées [SessionVoter](#sessionvoter), [SessionCreator](#sessioncreator) et [SessionServer](#sessionserver) qui seront utilisées respectivement sur les appareils des votants, du créateur et sur le serveur.
 
 
 ### Session (base)
 
-[Code](https://github.com/CeriAvignon/FlashQuiz/blob/TVS/src/Session.java)
+[Code](https://github.com/CeriAvignon/FlashQuiz/blob/TVS/src/votingsession/SessionBase.java)
 
 Cette classe __abstraite__ regroupe les attributs et fonctions partagés par les trois autres types de sessions.
 
@@ -199,7 +199,6 @@ Cette classe définit le déroulement de la session du point de vue du créateur
 Visibilité | Type                   | Nom              | Explication
 -----------|------------------------|------------------|--------------------------------------------
 privé      | vector\<int\>          | unvotedQuestions | la liste des index des questions non votées
-privé      | vector\<[VoterCreator](https://github.com/CeriAvignon/FlashQuiz/blob/TVS/Proposition_classe_voter.md#votercreator)\> | voters           | les votants participant à la session
 
 #### Fonctions
 __Accesseurs et mutateurs__
@@ -211,15 +210,17 @@ Cette classe gère le comportement du serveur lors de la session de vote.
 
 C'est elle qui communique avec les appareils des votants et du créateur de la session.
 
+Cette classe aura peut-être besoin de la liste des votants participant à la session.
+
 #### Attributs
 Visibilité | Type                  | Nom              | Explication
 -----------|-----------------------|------------------|--------------------------------------------
 privé      | vector\<int\>         | unvotedQuestions | la liste des index des questions non votées
 privé      | Creator               | creator          | le créateur de la session
-privé      | vector\<[VoterServer](https://github.com/CeriAvignon/FlashQuiz/blob/TVS/Proposition_classe_voter.md#voterserver)\> | voters           | les votants participant à la session
 
 #### Fonctions
 __Accesseurs et mutateurs__
+
 
 ## TODO
 - [ ] Déroulement des trois sessions
@@ -230,7 +231,7 @@ __Accesseurs et mutateurs__
 
 # UserAnswer
 
-[Code](https://github.com/CeriAvignon/FlashQuiz/blob/TVS/src/UserAnswer.java)
+[Code](https://github.com/CeriAvignon/FlashQuiz/blob/TVS/src/votingsession/UserAnswer.java)
 
 La réponse d'un votant à une question lors d'une session.
 
@@ -248,7 +249,6 @@ __Accesseurs et mutateurs__
 
 ### TODO
 - [ ] renommer _'userAnswer'_ en _'answer'_
-- [ ] l'attribut answered est probablement inutile: le serveur sait quelles questions ont été passé, et sait donc quelles questions ont été répondues ou non... (pas clair)
 - [ ] une fonction du style isCorrect() permettant de vérifier si la réponse du votant est correcte
 
 Une table sera nécessaire dans la base de données pour enregistrer les réponses des utilisateurs. Quelque chose qui ressemblerait à ça:
@@ -259,12 +259,3 @@ TABLE UserAnswer :
     Int ID_Session
     TEXT Content
 ```
-
-
-***
-
-
-# Voter
-
-[Proposition de structure pour les classes Voter](https://github.com/CeriAvignon/FlashQuiz/blob/TVS/Proposition_classe_voter.md)
-

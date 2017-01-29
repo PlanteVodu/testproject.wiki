@@ -12,7 +12,6 @@ publique           | [SessionVoter](#sessionvoter)     | la session de vote du p
 publique           | [SessionCreator](#sessioncreator) | la session de vote du pdv créateur de la session
 publique           | [SessionServer](#sessionserver)   | la session de vote gérée par le serveur
 publique           | [UserAnswer](#useranswer)         | une réponse à une question d'un votant
-publique           | [Voter](#voter)                   | un votant
 
 ***
 

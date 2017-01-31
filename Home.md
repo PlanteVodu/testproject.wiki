@@ -3,11 +3,6 @@
 
 ## Documents Traitement des Votes et Statistiques (TVS)
 
-1. [Liste des classes](https://github.com/CeriAvignon/FlashQuiz/wiki/[TVS]-Liste-classes)
-2. [Architecture Session(s)](https://github.com/CeriAvignon/FlashQuiz/wiki/[TVS]-Architecture-sessions)
-3. [Déroulement d'une session de vote](https://github.com/CeriAvignon/FlashQuiz/wiki/[TVS]-Déroulement-d'une-session-de-vote)
-
-[Lien wiki][wiki/[TVS]-Architecture-sessions]
-
-
-[wiki]: https://github.com/FildasPA/testproject/wiki
+1. [Liste des classes]([TVS]-Liste-classes)
+2. [Architecture Session(s)]([TVS]-Architecture-sessions)
+3. [Déroulement d'une session de vote]([TVS]-Déroulement-d'une-session-de-vote)

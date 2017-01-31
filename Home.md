@@ -7,7 +7,7 @@
 2. [Architecture Session(s)](https://github.com/CeriAvignon/FlashQuiz/wiki/[TVS]-Architecture-sessions)
 3. [Déroulement d'une session de vote](https://github.com/CeriAvignon/FlashQuiz/wiki/[TVS]-Déroulement-d'une-session-de-vote)
 
-[Lien wiki][wiki](/[TVS]-Architecture-sessions)
+[Lien wiki][wiki/[TVS]-Architecture-sessions]
 
 
 [wiki]: https://github.com/FildasPA/testproject/wiki

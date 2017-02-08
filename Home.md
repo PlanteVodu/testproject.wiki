@@ -10,19 +10,19 @@
 ```
 Terminal 1                        | Terminal 2                        
 ----------------------------------|-------------------------------------------
-$ __make__                        | __$ make__
+$ make                            | $ make
 Bonjour!                          | Bonjour!
 ----------------------------------|-------------------------------------------
-λ __os__                          | λ
+λ os                              | λ
 Demandé à démarrer un serveur sur |
 le port 9090...                   |
 Serveur démarré!                  |
 ----------------------------------|-------------------------------------------
-λ                                 | λ __js__
+λ                                 | λ js
                                   | Demandé à rejoindre le serveur sur 
                                   | le port 9090...
                                   | Reçu: Bienvenue #0!
 ----------------------------------|-------------------------------------------
-λ                                 | λ __capitalize Une chaîne de caractères__
+λ                                 | λ capitalize Une chaîne de caractères
                                   | Reçu: UNE CHAÎNE DE CARACTÈRES
 ```

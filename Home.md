@@ -18,9 +18,9 @@ Demandé à démarrer un serveur sur |
 le port 9090...                   |
 Serveur démarré!                  |
 ----------------------------------|-------------------------------------------
-                                  | λ js
-#0 nouvelle connexion établie     | Demandé à rejoindre le serveur sur 
-λ                                 | le port 9090...
+#0 nouvelle connexion établie     | λ js
+                                  | Demandé à rejoindre le serveur sur 
+                                  | le port 9090...
                                   | Reçu: Bienvenue #0!
 ----------------------------------|-------------------------------------------
 λ                                 | λ capitalize Une chaîne de caractères

@@ -18,11 +18,19 @@ Demandé à démarrer un serveur sur |
 le port 9090...                   |
 Serveur démarré!                  |
 ----------------------------------|-------------------------------------------
-λ                                 | λ js
-                                  | Demandé à rejoindre le serveur sur 
-                                  | le port 9090...
+                                  | λ js
+#0 nouvelle connexion établie     | Demandé à rejoindre le serveur sur 
+λ                                 | le port 9090...
                                   | Reçu: Bienvenue #0!
 ----------------------------------|-------------------------------------------
 λ                                 | λ capitalize Une chaîne de caractères
                                   | Reçu: UNE CHAÎNE DE CARACTÈRES
+----------------------------------|-------------------------------------------
+λ send-to-all Un message          | Reçu: Un message
+----------------------------------|-------------------------------------------
+#0 connexion terminée             | λ q
+                                  | A la prochaine!
+----------------------------------|-------------------------------------------
+λ q                               | 
+A la prochaine!                   |
 ```

@@ -20,7 +20,7 @@ Serveur démarré!                  |
 ----------------------------------|-------------------------------------------
 λ                                 | λ __js__
                                   | Demandé à rejoindre le serveur sur 
-                                  |  le port 9090...
+                                  | le port 9090...
                                   | Reçu: Bienvenue #0!
 ----------------------------------|-------------------------------------------
 λ                                 | λ __capitalize Une chaîne de caractères__

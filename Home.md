@@ -7,7 +7,7 @@
 2. [Architecture Session(s)](wiki/%5BTVS%5D-Architecture-sessions)
 3. [Déroulement d'une session de vote](wiki/%5BTVS%5D-D%C3%A9roulement(s)-d'une-session-de-vote)
 
-```
+
 Terminal 1                                        | Terminal 2                        
 --------------------------------------------------|---------------------------------------------------
 $ make                                            | $ make 
@@ -23,4 +23,3 @@ Serveur démarré!                                  |
 --------------------------------------------------|---------------------------------------------------
 λ                                                 | λ capitalize Une chaîne de caractères
                                                   | Reçu: UNE CHAÎNE DE CARACTÈRES
-```
